@@ -1,0 +1,25 @@
+{
+  "name": "ai-sdk-stale-ondata-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproduction for stale onData closure issue in @ai-sdk/react useChat",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.9",
+    "@ai-sdk/react": "^3.0.26",
+    "ai": "^6.0.25",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
